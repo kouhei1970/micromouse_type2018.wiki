@@ -1,15 +1,9 @@
 Welcome to the micromouse_type2018 wiki!
-[f:id:kouhei_ito:20180807180542p:plain]
 
 物作りは決心の積み重ね。
 物作りは決心の行ったり来たり。
 この記事が完成した時には、新しいマイクロマウスができているはず。
 自分用のモノづくりテンプレ記事です。
-
-
-[https://github.com/kouhei1970/micromouse_type2018.git:title]
-
-
 
 ## マイクロマウスを作るための思考整理
 * マイクロマウス に取り組む目的
@@ -39,7 +33,8 @@ Welcome to the micromouse_type2018 wiki!
     * STM32F413CHU6
         * SRAM 320KB 
         * ROM 1.5MB
-        * [https://www.st.com/resource/en/reference_manual/dm00305666.pdf]
+        * [manual](https://www.st.com/resource/en/reference_manual/dm00305666.pdf)
+
 * 走行モータ
     * 1717T003SR
     * [http://www.shinkoh-faulhaber.jp/wp-content/uploads/2013/06/JP_1717_SR_DFF.pdf]
